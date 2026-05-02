@@ -48,13 +48,20 @@ export default function HeroTwo() {
           <div className="col-lg-12">
             {/* <!-- START HERO DESIGN AREA --> */}
             <div className="hero-content wow fadeInUp text-center delay-0-2s">
-              <Image className="profile-img" src={me2} alt="Profile" />
+              <Image
+                className="profile-img"
+                src={me2}
+                alt="Sangram Kumar Patra"
+              />
               <h2>
-                Freelance <br /> Brand Designer
+                Sangram Kumar Patra
+                <br />
+                React Developer
               </h2>
-              <p>
-                Hi, I’m Walker, a passionate UX Designer dedicated to creating
-                user-friendly digital experiences.
+              <p className="mx-auto" style={{ maxWidth: "40rem" }}>
+                Bengaluru, 560076 · 3.1 years building scalable web apps with
+                React.js, Next.js, and modern JavaScript—SEO, APIs, and
+                performance-minded UI.
               </p>
               <Link className="theme-btn" href="#contact">
                 Get In touch

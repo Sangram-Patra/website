@@ -17,31 +17,50 @@ export default function AboutTwo() {
         <div className="row">
           {/* <!-- START ABOUT TEXT DESIGN AREA --> */}
           <div className="col-lg-4 col-sm-12 about-image">
-            <Image className="aboutimages" src={me2} alt="" />
+            <Image
+              className="aboutimages"
+              src={me2}
+              alt="Sangram Kumar Patra"
+            />
           </div>
           <div className="col-lg-8 col-sm-12">
             <div className="about-content-part wow fadeInUp delay-0-2s">
               <p>
-                I’m Noir Walker, a seasoned UX designer with over 8 years of
-                experience in crafting intuitive and engaging digital
-                experiences. My journey began with a background in graphic
-                design, where I discovered my passion for understanding user
-                behavior and translating it into seamless interactions.
+                I’m <strong>Sangram Kumar Patra</strong>, a React Developer at
+                Codewave Technology, Bengaluru. MCA from BPUT, Odisha. I ship
+                eCommerce, AI dashboards, social, HR, and fitness products
+                with React, Next.js, and strong SEO and performance practices.
               </p>
             </div>
             {/* <!-- START COUNTER DESIGN AREA --> */}
             <div className="hero-counter-area d-flex justify-content-between wow fadeInUp delay-0-4s">
               <div className="counter-item counter-text-wrap">
-                <CountUp className="count-text plus" start={0} end={8} enableScrollSpy />
+                <CountUp
+                  className="count-text plus"
+                  start={0}
+                  end={3.1}
+                  decimals={1}
+                  enableScrollSpy
+                />
                 <span className="counter-title">Years Of Experience</span>
               </div>
               <div className="counter-item counter-text-wrap">
-              <CountUp className="count-text k-plus" start={0} end={1} enableScrollSpy />
-                <span className="counter-title">Complete Projects</span>
+                <CountUp
+                  className="count-text plus"
+                  start={0}
+                  end={6}
+                  enableScrollSpy
+                />
+                <span className="counter-title">Products &amp; Projects</span>
               </div>
               <div className="counter-item counter-text-wrap">
-              <CountUp className="count-text percent" start={0} end={90} enableScrollSpy />
-                <span className="counter-title">Client Satisfactions</span>
+                <CountUp
+                  className="count-text percent"
+                  start={0}
+                  end={30}
+                  enableScrollSpy
+                />
+                <span className="counter-title">Performance gain (typical)</span>
               </div>
             </div>
             {/* <!-- / END COUNTER DESIGN AREA --> */}

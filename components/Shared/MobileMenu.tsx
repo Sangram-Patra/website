@@ -56,7 +56,7 @@ export default function MobileMenu() {
             <Link className="mnav" href="#projects">Projects</Link>
           </li>
           <li>
-            <Link className="mnav" href="#blog">Blog</Link>
+            <Link className="mnav" href="#experience">Experience</Link>
           </li>
           <li>
             <Link className="mnav" href="#about">About</Link>

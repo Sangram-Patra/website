@@ -50,8 +50,7 @@ export default function HeaderTwo() {
                                                 <li><Link className="twonavstyle" href="/hometwo">Multipage Version</Link></li>
                                             </ul>
                                         </li>
-                                        <li><Link href="/service
-                                        " className="linkstyle twonavstyle">services</Link></li>
+                                        <li><Link href="/service" className="linkstyle twonavstyle">services</Link></li>
                                         <li className="has-dropdown"><Link href="/projects" className="linkstyle twonavstyle d-flex align-items-center">Projects <CaretDown className="nviconhv" size={20} /></Link>
                                             <ul className="sub-menu">
                                                 <li><Link className="twonavstyle" href="/twocolumn">Two Column</Link></li>
