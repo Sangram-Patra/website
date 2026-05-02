@@ -6,7 +6,7 @@ export default function NavItem() {
       <nav id="mobile-menu">
         <ul className="onepage">
           <li>
-            <Link href="/hometwo" className="">
+            <Link href="/#home" className="">
               Home
             </Link>
           </li>
@@ -21,8 +21,8 @@ export default function NavItem() {
             </Link>
           </li>
           <li>
-            <Link href="#blog" className="linkstyle">
-              Blog
+            <Link href="#experience" className="linkstyle">
+              Experience
             </Link>
           </li>
           <li>

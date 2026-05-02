@@ -4,11 +4,10 @@ import me2 from "@/public/images/about/me2.jpg";
 import Link from "next/link";
 import {
   EnvelopeSimple,
-  FacebookLogo,
   GithubLogo,
   LinkedinLogo,
+  Phone,
   User,
-  XLogo,
 } from "@phosphor-icons/react";
 
 export default function ContactTwo() {
@@ -25,35 +24,52 @@ export default function ContactTwo() {
         <div className="row">
           <div className="col-lg-6">
             <div className="contact-content-part wow fadeInUp delay-0-2s">
-              <Image className="contactimg" src={me2} alt="" />
-              <p> Are you ready?</p>
-              <h2> Elevate Your Brand experience to the next level</h2>
+              <Image
+                className="contactimg"
+                src={me2}
+                alt="Sangram Kumar Patra"
+              />
+              <p>Bengaluru, 560076 · +91 9861852260</p>
+              <h2>Let’s talk about your next React or Next.js build</h2>
               <p>
-                Hi, I’m Walker, a passionate UX Designer dedicated to creating
-                user-friendly digital experiences.
+                Hi, I’m <strong>Sangram Kumar Patra</strong> — Web Developer at
+                Codewave. Email me or connect on LinkedIn and GitHub.
               </p>
               {/* <!-- START CONTACT SINGLEDESIGN AREA --> */}
               <div className="single-contact wow fadeInUp" data-wow-delay=".6s">
                 <div className="about-social">
                   <ul>
                     <li>
-                      <Link className="socaillink" href="#">
-                        <FacebookLogo />
-                      </Link>
-                    </li>
-                    <li>
-                      <Link className="socaillink" href="#">
-                        <XLogo />
-                      </Link>
-                    </li>
-                    <li>
-                      <Link className="socaillink" href="#">
+                      <Link
+                        className="socaillink"
+                        href="https://www.linkedin.com/in/sangram-patra/"
+                        target="_blank"
+                        rel="noreferrer"
+                      >
                         <LinkedinLogo />
                       </Link>
                     </li>
                     <li>
-                      <Link className="socaillink" href="#">
+                      <Link
+                        className="socaillink"
+                        href="https://github.com/Sangram-Patra"
+                        target="_blank"
+                        rel="noreferrer"
+                      >
                         <GithubLogo />
+                      </Link>
+                    </li>
+                    <li>
+                      <Link
+                        className="socaillink"
+                        href="mailto:sangramkumarp530@gmail.com"
+                      >
+                        <EnvelopeSimple />
+                      </Link>
+                    </li>
+                    <li>
+                      <Link className="socaillink" href="tel:+919861852260">
+                        <Phone />
                       </Link>
                     </li>
                   </ul>
@@ -78,8 +94,8 @@ export default function ContactTwo() {
                         type="text"
                         id="name"
                         className="form-control"
-                        value=""
-                        placeholder="Steve Milner"
+                        name="name"
+                        placeholder="Your name"
                         data-error="Please enter your Name"
                       />
                       <label htmlFor="name" className="for-icon">
@@ -95,8 +111,8 @@ export default function ContactTwo() {
                         type="email"
                         id="email"
                         className="form-control"
-                        value=""
-                        placeholder="hello@websitename.com"
+                        name="email"
+                        placeholder="you@example.com"
                         data-error="Please enter your Email"
                       />
                       <label htmlFor="email" className="for-icon">
@@ -107,17 +123,17 @@ export default function ContactTwo() {
                   </div>
                   <div className="col-md-12">
                     <div className="form-group">
-                      <label htmlFor="name">Subject</label>
+                      <label htmlFor="subject">Phone (optional)</label>
                       <input
                         type="text"
                         id="subject"
                         className="form-control"
-                        value=""
-                        placeholder="Your Subject"
-                        data-error="Please enter your Name"
+                        name="phone"
+                        placeholder="+91 9861852260"
+                        data-error="Please enter a valid phone"
                       />
-                      <label htmlFor="name" className="for-icon">
-                        <User />
+                      <label htmlFor="subject" className="for-icon">
+                        <Phone />
                       </label>
                       <div className="help-block with-errors"></div>
                     </div>

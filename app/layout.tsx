@@ -13,9 +13,9 @@ import SmoothScroll from "@/components/Shared/SmoothScroll";
 import SectionScroll from "@/components/Shared/SectionScroll";
 
 export const metadata: Metadata = {
-  title: "Sangram Patra — Software Developer (React)",
+  title: "Sangram Kumar Patra — React Developer",
   description:
-    "Portfolio of Sangram Patra, React & Next.js focused software developer based in Bengaluru, India.",
+    "React & Next.js developer in Bengaluru. MCA (BPUT). 3+ years building scalable web apps, SEO, and performance-focused UIs.",
 };
 
 export default function RootLayout({

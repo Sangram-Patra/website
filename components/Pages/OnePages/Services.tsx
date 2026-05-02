@@ -20,9 +20,10 @@ export default function Services() {
               <h5>01</h5>
               <h4>React & Next.js Development</h4>
               <p>
-                Build fast, accessible web apps with React, Next.js and
-                TypeScript. Strong focus on component architecture, state
-                management, performance and SEO.
+                Production-ready SPAs and SSR/SSG sites with React and Next.js,
+                TypeScript, micro-frontends where needed, and clean component
+                architecture—aligned with how I ship products like Gearx and
+                Nomigo.
               </p>
             </div>
           </div>
@@ -58,10 +59,11 @@ export default function Services() {
             <div className="service-item wow fadeInUp delay-0-8s">
               <ArrowUpRight className="icopos" />
               <h5>04</h5>
-              <h4>Performance & DX</h4>
+              <h4>SEO, Performance &amp; Quality</h4>
               <p>
-                Lighthouse-driven optimization, code-splitting, caching, testing
-                and CI to keep apps fast and maintainable.
+                Lighthouse and Core Web Vitals improvements (e.g. ~40% SEO gain
+                on Gearx), code splitting, lazy loading, Jest/RTL, and CI/CD so
+                teams can move fast without regressions.
               </p>
             </div>
           </div>

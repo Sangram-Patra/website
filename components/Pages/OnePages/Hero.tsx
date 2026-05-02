@@ -45,8 +45,16 @@ export default function Hero() {
           <div className="col-lg-12">
             {/* <!-- START HERO DESIGN AREA --> */}
             <div className="hero-content wow fadeInUp text-center delay-0-2s">
-              <h2 className="">Sangram Patra</h2>
-              <p>Bengaluru, India • React-focused web developer (3+ years)</p>
+              <h2 className="">Sangram Kumar Patra</h2>
+              <p className="mb-2">
+                React Developer · Bengaluru, 560076
+              </p>
+              <p className="mx-auto" style={{ maxWidth: "42rem" }}>
+                Experienced React Developer with 3.1 years building scalable,
+                responsive web apps with React.js, Next.js, and modern
+                JavaScript—focused on API integration, SEO, performance, and
+                polished UX.
+              </p>
               <Link className="theme-btn" href="#contact">
                 Get In touch
               </Link>

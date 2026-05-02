@@ -24,12 +24,16 @@ export default function Contact() {
         <div className="row">
           <div className="col-lg-6">
             <div className="contact-content-part wow fadeInUp delay-0-2s">
-              <Image className="contactimg" src={me} alt="" />
-              <p>Based in Bengaluru, India</p>
+              <Image
+                className="contactimg"
+                src={me}
+                alt="Sangram Kumar Patra"
+              />
+              <p>Bengaluru, 560076 · +91 9861852260</p>
               <h2>Let’s build something in React</h2>
               <p>
-                Hi, I’m <strong>Sangram Patra</strong> — Software Developer
-                focused on modern React and Next.js apps.
+                Hi, I’m <strong>Sangram Kumar Patra</strong> — React Developer
+                focused on scalable Next.js apps, SEO, and performance.
               </p>
               {/* <!-- START CONTACT SINGLEDESIGN AREA --> */}
               <div className="single-contact wow fadeInUp" data-wow-delay=".6s">
@@ -63,6 +67,11 @@ export default function Contact() {
                         <EnvelopeSimple />
                       </Link>
                     </li>
+                    <li>
+                      <Link className="socaillink" href="tel:+919861852260">
+                        <Phone />
+                      </Link>
+                    </li>
                   </ul>
                 </div>
               </div>
@@ -86,8 +95,8 @@ export default function Contact() {
                         type="text"
                         id="name"
                         className="form-control"
-                        value=""
-                        placeholder="Steve Milner"
+                        name="name"
+                        placeholder="Your name"
                         data-error="Please enter your Name"
                       />
                       <label htmlFor="name" className="for-icon">
@@ -103,8 +112,8 @@ export default function Contact() {
                         type="email"
                         id="email"
                         className="form-control"
-                        value=""
-                        placeholder="hello@websitename.com"
+                        name="email"
+                        placeholder="you@example.com"
                         data-error="Please enter your Email"
                       />
                       <label htmlFor="email" className="for-icon">
@@ -120,9 +129,9 @@ export default function Contact() {
                         type="text"
                         id="subject"
                         className="form-control"
-                        value="9861852260"
-                        placeholder="Your Phone"
-                        data-error="Please enter your Name"
+                        name="phone"
+                        placeholder="+91 9861852260"
+                        data-error="Please enter your phone number"
                       />
                       <label htmlFor="name" className="for-icon">
                         <Phone />
