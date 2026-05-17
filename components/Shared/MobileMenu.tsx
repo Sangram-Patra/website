@@ -2,8 +2,7 @@
 import { List, X } from "@phosphor-icons/react";
 import Link from "next/link";
 import { useState, useEffect } from "react";
-import Logo from "@/public/images/logo.png";
-import Image from "next/image";
+import BrandLogo from "./BrandLogo";
 
 export default function MobileMenu() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -30,9 +29,7 @@ export default function MobileMenu() {
       <div className="navflex">
         <div className="logo-area">
           <div className="logo">
-            <Link href="/">
-              <Image className="logo-img" src={Logo} alt="" />
-            </Link>
+            <BrandLogo />
           </div>
         </div>
       </div>

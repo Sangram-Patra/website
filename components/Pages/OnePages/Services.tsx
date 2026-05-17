@@ -22,8 +22,8 @@ export default function Services() {
               <p>
                 Production-ready SPAs and SSR/SSG sites with React and Next.js,
                 TypeScript, micro-frontends where needed, and clean component
-                architecture—aligned with how I ship products like Gearx and
-                Nomigo.
+                architecture—aligned with how I ship products like Gearx,
+                Nomigo, and Fynxt.
               </p>
             </div>
           </div>

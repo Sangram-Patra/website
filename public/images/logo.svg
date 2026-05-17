@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 44" fill="none" role="img" aria-label="Sangram Patra">
+  <g stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M26 6C14 6 10 14 10 22C10 30 14 38 26 38" />
+    <path d="M54 6C66 6 70 14 70 22C70 30 66 38 54 38" />
+  </g>
+  <line x1="82" y1="5" x2="82" y2="39" stroke="#ffffff" stroke-width="1.5" />
+  <text
+    x="92"
+    y="19"
+    fill="#ffffff"
+    font-family="'Clash Display', sans-serif"
+    font-size="11.5"
+    font-weight="700"
+    letter-spacing="0.14em"
+  >
+    SANGRAM
+  </text>
+  <text
+    x="92"
+    y="35"
+    fill="#ffffff"
+    font-family="'Clash Display', sans-serif"
+    font-size="11.5"
+    font-weight="700"
+    letter-spacing="0.14em"
+  >
+    PATRA
+  </text>
+</svg>

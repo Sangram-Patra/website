@@ -1,45 +1,51 @@
-import Image from "next/image";
 import Link from "next/link";
-import blog1 from "@/public/images/blog/blog1.jpg";
-import blog2 from "@/public/images/blog/blog2.jpg";
-import blog3 from "@/public/images/blog/blog3.jpg";
 
-const experiences = [
+type ExperienceItem = {
+  label: string;
+  period: string;
+  title: string;
+  description: string;
+  href?: string;
+};
+
+const experiences: ExperienceItem[] = [
   {
-    image: blog1,
-    category: "Current role",
-    date: "July 2023 – Present",
-    title: "Codewave Technology — Web Developer, Bengaluru",
-    summary:
-      "Leading requirement clarifications and client demos, proposing solutions for the team, and contributing to code review. Shipping products including Gearx (Next.js eCommerce), AI work on Amplif / Prompt360.ai, Nomigo (social food blog), Glue (employee management), and Mintmoves (fitness).",
-    href: "#projects",
-    cta: "See projects",
+    label: "Current role",
+    period: "July 2023 – Present · Bengaluru",
+    title: "Codewave Technology — Web Developer",
+    description:
+      "Leading requirement clarifications and client demos, proposing solutions for the team, and contributing to code review. Shipping products including Gearx, Fynxt, Nomigo, Glue, Mintmoves, and AI work on Amplif / Prompt360.ai.",
+    href: "https://codewave.com/",
   },
   {
-    image: blog2,
-    category: "Earlier role",
-    date: "March 2023 – June 2023",
-    title: "Apie Tech — Software Developer, Bhubaneswar",
-    summary:
-      "Built features for Pickup Ninja, a delivery application—end-to-end UI flows and integrations for riders and customers.",
-    href: "#projects",
-    cta: "Pickup Ninja",
+    label: "Earlier role",
+    period: "March 2023 – June 2023 · Bhubaneswar",
+    title: "Apie Tech — Software Developer",
+    description:
+      "Built features for Pickup Ninja, a neighborhood services and delivery platform—end-to-end UI flows and integrations for riders and customers.",
+    href: "https://apie.tech/",
   },
   {
-    image: blog3,
-    category: "Education",
-    date: "BPUT, Odisha",
+    label: "Teaching & entrepreneurship",
+    period: "June 2017 – May 2022 · Bhubaneswar",
+    title:
+      "Arya School of Management & Information Technology (ASMIT) — Faculty",
+    description:
+      "Faculty member at ASMIT (BBA, BCA, and management programs). In parallel, ran my own coaching institute—mentoring students while building entrepreneurial and classroom leadership experience.",
+    href: "https://www.aryamgt.ac.in/",
+  },
+  {
+    label: "Education",
+    period: "BPUT, Odisha",
     title: "MCA — Master of Computer Applications",
-    summary:
+    description:
       "Strong foundation in software engineering, algorithms, and systems—applied daily in React, Next.js, and full-stack integration work.",
-    href: "#about",
-    cta: "About me",
   },
 ];
 
 export default function Stories() {
   return (
-    <section id="experience" className="blog-area">
+    <section id="experience" className="blog-area experience-area">
       <div className="container">
         <div className="row">
           <div className="col-xl-12 col-lg-12">
@@ -48,30 +54,24 @@ export default function Stories() {
             </div>
           </div>
         </div>
-        <div className="row ">
+        <div className="row g-4">
           {experiences.map((item) => (
             <div key={item.title} className="col-md-6 col-lg-4">
-              <div className="blog-post-box">
-                <div className="blog-post-img">
-                  <Link href={item.href}>
-                    <Image className="bimages" src={item.image} alt="" />
+              <div className="project-link-card experience-card h-100 d-flex flex-column">
+                <span className="experience-badge">{item.label}</span>
+                <p className="experience-period">{item.period}</p>
+                <h4>{item.title}</h4>
+                <p className="flex-grow-1">{item.description}</p>
+                {item.href && (
+                  <Link
+                    className="theme-btn align-self-start"
+                    href={item.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    View company
                   </Link>
-                  <div className="blog-post-category">
-                    <Link href={item.href}>{item.category}</Link>
-                  </div>
-                </div>
-                <div className="blog-post-caption">
-                  <h3>{item.date}</h3>
-                  <h2>
-                    <Link className="link-decoration" href={item.href}>
-                      {item.title}
-                    </Link>
-                  </h2>
-                  <p className="mb-3 small text-opacity-75">{item.summary}</p>
-                  <Link className="theme-btn" href={item.href}>
-                    {item.cta} <i className="ri-arrow-right-line"></i>
-                  </Link>
-                </div>
+                )}
               </div>
             </div>
           ))}

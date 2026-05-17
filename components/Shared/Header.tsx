@@ -1,8 +1,6 @@
 "use client";
-import Image from "next/image";
-import Link from "next/link";
-import Logo from "@/public/images/logo.png";
 import React, { useEffect, useState } from "react";
+import BrandLogo from "./BrandLogo";
 import NavItem from "./NavItem";
 
 export default function Header() {
@@ -30,9 +28,7 @@ export default function Header() {
               <div className="col-xl-2 col-lg-2 col-md-2 col-6 col-sm-3">
                 <div className="logo-area">
                   <div className="logo">
-                    <Link href="/">
-                      <Image className="logo-img" src={Logo} alt="Sangram Kumar Patra" />
-                    </Link>
+                    <BrandLogo />
                   </div>
                 </div>
               </div>
