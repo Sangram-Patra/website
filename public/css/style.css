@@ -43,8 +43,8 @@ Version      : 1.0
   --button-border: rgba(119, 119, 125, 0.2);
   --body-background: #000;
   --grey-bg: #e6eaee;
-  --text-font: "Poppins", sans-serif;
-  --title-font: "Poppins", sans-serif;
+  --text-font: "General Sans", sans-serif;
+  --title-font: "Clash Display", sans-serif;
 }
 
 * {
@@ -967,9 +967,12 @@ html {
   transition: all 500ms ease;
 }
 
-.logo .logo-img {
-  width: 70px;
-  height: 28px;
+.logo .logo-img,
+.logo .brand-logo {
+  display: block;
+  height: 32px;
+  width: auto;
+  color: var(--text-color);
 }
 
 .main-menu {
@@ -2088,6 +2091,69 @@ ul.extra-skills li i {
   padding-top: 100px;
   padding-bottom: 100px;
   background: var(--black-color);
+}
+
+.project-link-card {
+  padding: 28px;
+  border: 1px solid var(--button-border);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.project-link-card h4 {
+  margin-bottom: 12px;
+  color: var(--heading-color);
+}
+
+.project-link-card p {
+  margin-bottom: 20px;
+  color: var(--text-color);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.project-access-badge {
+  display: inline-block;
+  padding: 12px 24px;
+  border: 1px dashed var(--button-border);
+  border-radius: 4px;
+  color: var(--subtitle-color);
+  font-family: var(--text-font);
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  cursor: default;
+  opacity: 0.85;
+}
+
+.experience-area .row.g-4 {
+  margin-top: 10px;
+}
+
+.experience-card .experience-badge {
+  display: inline-block;
+  align-self: flex-start;
+  margin-bottom: 14px;
+  padding: 6px 12px;
+  border: 1px solid var(--button-border);
+  border-radius: 2em;
+  color: var(--primary-color);
+  font-family: var(--text-font);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.experience-card .experience-period {
+  margin-bottom: 10px;
+  color: var(--subtitle-color);
+  font-family: var(--text-font);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.experience-card h4 {
+  margin-bottom: 12px;
 }
 
 .filter ul {

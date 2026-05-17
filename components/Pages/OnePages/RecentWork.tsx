@@ -1,47 +1,56 @@
 import Link from "next/link";
 
-const projects = [
+type Project = {
+  title: string;
+  description: string;
+  href?: string;
+  restricted?: boolean;
+  restrictedLabel?: string;
+};
+
+const projects: Project[] = [
   {
     title: "Gearx",
     description:
-      "SEO-focused eCommerce platform on Next.js—helped raise Lighthouse SEO score by about 40%.",
-    href: "https://github.com/Sangram-Patra",
-    linkLabel: "GitHub",
+      "Musical instruments marketplace on Next.js—eCommerce flows, SEO, and performance work that helped raise Lighthouse SEO scores by about 40%.",
+    href: "https://gearx.ai/",
   },
   {
     title: "Amplif & Prompt360.ai",
     description:
-      "AI product work: integrations, dashboards, and fast UI layers for prompt and workflow tooling.",
-    href: "https://www.linkedin.com/in/sangram-patra/",
-    linkLabel: "LinkedIn",
+      "AI product admin dashboards—integrations, prompt workflows, and analytics UI. Access is subscription-only; demos available on request.",
+    restricted: true,
+    restrictedLabel: "Subscription only",
   },
   {
     title: "Nomigo",
     description:
-      "Social food-blog style app—social features, content feeds, and responsive mobile-first UI.",
-    href: "https://www.linkedin.com/in/sangram-patra/",
-    linkLabel: "Highlights",
+      "Food social network—dining discovery, reviews, feeds, and mobile-first experiences for restaurant-goers.",
+    href: "https://www.nomigo.ai/",
   },
   {
     title: "Glue",
     description:
-      "Employee management product—scheduling, profiles, and internal workflows with React.",
-    href: "https://www.linkedin.com/in/sangram-patra/",
-    linkLabel: "Highlights",
-  },
-  {
-    title: "Mintmoves",
-    description:
-      "Fitness application—tracking, goals, and engaging UX for end users.",
-    href: "https://www.linkedin.com/in/sangram-patra/",
-    linkLabel: "Highlights",
+      "Company-internal self-management web app—employee workflows, scheduling, and profiles built with React.",
+    href: "https://glueapp.co/",
   },
   {
     title: "Pickup Ninja",
     description:
-      "Delivery application at Apie Tech, Bhubaneswar—logistics flows and rider/customer-facing UI.",
-    href: "https://www.linkedin.com/in/sangram-patra/",
-    linkLabel: "Highlights",
+      "Neighborhood services platform—book verified local pros for delivery, repairs, and home services with real-time tracking.",
+    href: "https://pickup.ninja/",
+  },
+  {
+    title: "Mintmoves",
+    description:
+      "Move-to-earn fitness product—consumer app at mintmoves.life; I led front-end work on the subscription admin panel.",
+    href: "https://mintmoves.life/",
+  },
+  {
+    title: "Fynxt",
+    description:
+      "Modular fintech platform for FX/CFD brokers—CRM, client portal, IB manager, onboarding, and trading operations at scale.",
+    href: "https://fynxt.com/",
   },
 ];
 
@@ -62,14 +71,25 @@ export default function RecentWork() {
               <div className="project-link-card h-100 d-flex flex-column">
                 <h4>{project.title}</h4>
                 <p className="flex-grow-1">{project.description}</p>
-                <Link
-                  className="theme-btn align-self-start"
-                  href={project.href}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  {project.linkLabel}
-                </Link>
+                {project.restricted ? (
+                  <span
+                    className="project-access-badge align-self-start"
+                    title={project.description}
+                  >
+                    {project.restrictedLabel ?? "Private access"}
+                  </span>
+                ) : (
+                  project.href && (
+                    <Link
+                      className="theme-btn align-self-start"
+                      href={project.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      View app
+                    </Link>
+                  )
+                )}
               </div>
             </div>
           ))}
